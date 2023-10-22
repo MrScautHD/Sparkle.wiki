@@ -31,6 +31,6 @@ Table of Contents
 ==================
 
 - [Getting Started](https://github.com/MrScautHD/Sparkle/wiki/Getting-Started)
-- [Load Content](NEXT SIDE)
+- [Load Content](https://github.com/MrScautHD/Sparkle/wiki/Load-Content)
 - [Contributing](https://github.com/MrScautHD/Sparkle/blob/main/CONTRIBUTING.md)
 - [License](https://github.com/MrScautHD/Sparkle/blob/main/LICENSE)
