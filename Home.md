@@ -26,11 +26,3 @@ dotnet add package Sparkle --version [VERSION]
 🌋 Graphic Engine
 ==================
 - [OpenGl](https://www.opengl.org/)
-
-Table of Contents
-==================
-
-- [Getting Started](https://github.com/MrScautHD/Sparkle/wiki/Getting-Started)
-- [Load Content](https://github.com/MrScautHD/Sparkle/wiki/Load-Content)
-- [Contributing](https://github.com/MrScautHD/Sparkle/blob/main/CONTRIBUTING.md)
-- [License](https://github.com/MrScautHD/Sparkle/blob/main/LICENSE)
