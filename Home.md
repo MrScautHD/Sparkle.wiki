@@ -30,7 +30,7 @@ dotnet add package Sparkle --version [VERSION]
 Table of Contents
 ==================
 
-- [Getting Started](NEXT SIDE)
+- [Getting Started](https://github.com/MrScautHD/Sparkle/wiki/Getting-Started#creating-a-game)
 - [Features](NEXT SIDE)
 - [Documentation](NEXT SIDE)
 - [Contributing](https://github.com/MrScautHD/Sparkle/blob/main/CONTRIBUTING.md)
