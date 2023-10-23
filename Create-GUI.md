@@ -28,3 +28,36 @@ public class MyGui : Gui {
     }
 }
 ```
+
+Create your own GUI Elements
+============================
+
+At first we need to create a new class and extend from GuiElements, after that we doing a new struct for all the datas that want to get implimented
+
+### Struct:
+```cs
+public struct MyGuiElementData {
+    
+    public string Text;
+    // Add more...
+
+    public MyGuiElementData() {
+        Text = string.Empty;
+        // Add more...
+    }
+}
+```
+
+### GuiElement:
+```cs
+public class MyGuiElement : GuiElement {
+
+    public string Text;
+
+    public MyGuiElement(string name, MyGuiElementData data, Anchor anchor, Vector2 offset, Vector2 size, Func<bool>? clickClickFunc) : base(name, anchor, offset, size, clickClickFunc) {
+        this.Text = data.Text;
+    }
+
+    protected override void Draw() { }
+}
+```
