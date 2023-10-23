@@ -16,7 +16,6 @@ public class MyOverlay : Overlay {
         base.Update();
     }
 
-
     protected override void AfterUpdate() {
         base.AfterUpdate();
     }
