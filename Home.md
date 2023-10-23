@@ -2,8 +2,8 @@
   <img width="512" src="https://cdn.discordapp.com/attachments/1036960672715644939/1131937257578836088/imaged.png" alt="Logo" align="center">
 </p>
 
-<h1 align="center" style="margin-top: 0px;">Welcome to Sparkle 🎉</h1>
-<h4 align="center">A fast, Cross-platform .NET 7 C# 11 game engine.</h4>
+<h1 align="center" style="margin-top: 0px;">Welcome to the Sparkle Wiki 🎉</h1>
+<h4 align="center">This wiki is dedicated to all things in Sparkle. Explore our documentation and guides to get started!</h4>
 
 ![grafik](https://user-images.githubusercontent.com/65916181/220327780-328a50de-def5-485a-b769-1f98b5c292ad.png)
 
