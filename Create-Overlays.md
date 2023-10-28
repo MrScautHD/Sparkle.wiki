@@ -40,9 +40,9 @@ public class MyGame : Game {
     protected override void Init() {
         base.Init();
 
-        this.MyOverlay = new MyOverlay("name");
-        this.MyOverlay.Enabled = true;
-        OverlayManager.AddOverlay(this.MyOverlay);
+        MyOverlay myOverlay = new MyOverlay("name");
+        myOverlay.Enabled = true;
+        OverlayManager.AddOverlay(myOverlay);
     }
 }
 ```
