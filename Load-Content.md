@@ -44,8 +44,8 @@ public class MyGame : Game {
     
     public MyGame(GameSettings settings) : base(settings) {}
 
-    protected override void Init() {
-        base.Init();
+    protected override void OnRun() {
+        base.OnRun();
         
         this.Content.AddProcessors(typeof(Font), new FontProcessor());
     }
