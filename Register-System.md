@@ -6,7 +6,17 @@ The Register system empowers you to efficiently manage your resources. To get st
 public class ShaderRegistry : Registry {
 
     public static Shader LightShader { get; private set; }
+
+    /// <summary>
+    /// Used for Initializes objects.
+    /// </summary>
+    protected internal override void Init() {
+        base.Init();
+    }
     
+    /// <summary>
+    /// Used for loading resources.
+    /// </summary>
     protected internal override void Load() {
         base.Load();
 
