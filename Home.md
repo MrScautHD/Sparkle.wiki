@@ -17,12 +17,14 @@
 dotnet add package Sparkle --version [VERSION]
 ```
 
-📚 Libraries (https://www.nuget.org/packages)
+📚 Libraries - [Nuget](https://www.nuget.org/packages/Sparkle)
 ==============================================
-- [RayLib](https://www.raylib.com/)
+- [RayLib](https://www.raylib.com)
+- [OpenTK](https://github.com/opentk/opentk)
 - [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json)
 - [JoltPhysicsSharp](https://www.nuget.org/packages/JoltPhysicsSharp)
 
 🌋 Graphic Engine
 ==================
 - [OpenGl](https://www.opengl.org/)
+- [Angle](https://github.com/google/angle) `(Vulkan, Direct3D, Metal...)`
