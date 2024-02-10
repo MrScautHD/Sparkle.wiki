@@ -17,7 +17,7 @@
 dotnet add package Sparkle --version [VERSION]
 ```
 
-📚 Libraries - [Nuget](https://www.nuget.org/packages/Sparkle)
+📚 Libraries - [Nuget](https://www.nuget.org/packages)
 ==============================================
 - [RayLib](https://www.raylib.com)
 - [OpenTK](https://github.com/opentk/opentk)
