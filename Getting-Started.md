@@ -1,7 +1,7 @@
 Basic project
 =============
 
-First, we need to initiate a new C# project utilizing .NET 7. You have the flexibility to choose the code editor of your preference.
+First, we need to initiate a new C# project utilizing .NET 8. You have the flexibility to choose the code editor of your preference.
 
 Following that, open the **NuGet** tab and search for **"Sparkle"** Then, select the **"Install"** option. **Alternatively**, as a second approach, you can open your terminal and execute the following command:
 ```
